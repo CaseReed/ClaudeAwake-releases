@@ -17,7 +17,7 @@ Apple silicon · free during the beta
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dark.png">
-  <img src="assets/screenshot-light.png" alt="The ClaudeAwake Safety settings and its menu bar panel, with lid closed mode on">
+  <img src="assets/screenshot-light.png" alt="The Auto awake settings of ClaudeAwake and its menu bar panel, keeping the Mac awake while Claude Code is working">
 </picture>
 
 ## Install
@@ -48,7 +48,7 @@ Apple silicon · free during the beta
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/states-dark.png">
-  <img src="assets/states-light.png" alt="The menu bar panel when lid closed mode is off, on, and when the Mac is warming up">
+  <img src="assets/states-light.png" alt="The menu bar panel with Auto awake on: waiting for Claude Code, awake while it works, then counting down to normal sleep once it is done">
 </picture>
 
 ### How much cooler

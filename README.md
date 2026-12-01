@@ -9,6 +9,9 @@ running: long downloads, builds and other tasks carry on. Meanwhile ClaudeAwake 
 When it gets warm, ClaudeAwake turns on Low Power Mode, so your Mac cools down and keeps working instead of
 heating up in your bag. It still lets your Mac go to sleep normally if it gets too hot or the battery runs low.
 
+With Auto awake, it does all this by itself while Claude Code is working: start a long task, close the lid
+and go. Your Mac sleeps again a few minutes after Claude Code is done.
+
 **[Download the beta](https://github.com/CaseReed/ClaudeAwake-releases/releases)** · macOS 26 or later ·
 Apple silicon · free during the beta
 
@@ -30,6 +33,10 @@ Apple silicon · free during the beta
 
 - **Lid closed mode.** Turn it on from the menu bar icon or with ⌥⌘A. Keep it on until you turn it off,
   or for 1, 2 or 4 hours.
+- **Auto awake** (from version 0.5.0). ClaudeAwake turns lid closed mode on by itself while Claude Code is
+  working, and lets your Mac sleep again a few minutes after it finishes or waits for you (5 minutes by default).
+  Cooling mode, safety sleep and the battery floor apply as always. Turn it on from its tile in the menu bar
+  panel, or in Settings › Auto awake.
 - **Cooling mode.** When the CPU warms up (85 °C by default), ClaudeAwake turns on Low Power Mode: your Mac
   gives up some speed, runs much cooler and keeps working. Your own Low Power Mode setting comes back once the
   Mac has cooled down, or when the session ends. You can turn it off in Settings › Safety › Cool down before sleeping.
@@ -91,28 +98,36 @@ There is no account. ClaudeAwake makes two kinds of network requests:
   hour, and usage counters such as how many days and sessions the app was used and how long sessions last. Each
   Mac is counted with a random identifier that comes from nothing on your Mac and is hashed before it leaves it.
   Never your name, files or temperatures, and TelemetryDeck does not store IP addresses. Turn it off any time in
-  Settings › General › Share anonymous usage statistics: nothing new is recorded after that.
+  Settings › About › Share anonymous usage statistics: nothing new is recorded after that.
+
+**Auto awake and Claude Code.** Turning Auto awake on adds a small hook to Claude Code's settings
+(`~/.claude/settings.json`), after saving a copy of the file next to it. The hook tells ClaudeAwake, on your Mac
+only, when Claude Code starts working, finishes or waits for you: a time, a session identifier and the kind of
+event. Never your prompts, code, commands, file paths or answers. It changes no other Claude Code setting, and
+turning Auto awake off removes it. Sessions started by Auto awake send no usage statistics.
 
 Logs stay on your Mac until you export them and send them yourself.
 
 ## Updates and the end of the beta
 
 ClaudeAwake checks for a new version once a day and asks before installing it. You can also check from
-Settings › General › Check for updates. Each beta works until the date shown there. After that, lid-closed
+Settings › About › Check for updates. Each beta works until the date shown there. After that, lid-closed
 mode stays off until you install a newer version.
 
 ## Feedback
 
-Found a bug? In the app, Settings › General › Feedback › Report a bug… opens the form with your app version and
+Found a bug? In the app, Settings › About › Feedback › Report a bug… opens the form with your app version and
 Mac model already filled in. For an idea, or if you are not at your Mac, [open an issue](https://github.com/CaseReed/ClaudeAwake-releases/issues/new/choose).
-Say what happened, when, and what you expected. The logs from Settings › General › Diagnostics › Export… help a
+Say what happened, when, and what you expected. The logs from Settings › About › Diagnostics › Export… help a
 lot: the zip holds the app's temperature and battery samples, its events, your settings and your Mac's model.
 Issues are public, so attach it only if you are fine with that.
 
 ## Uninstall
 
-Quit ClaudeAwake from its menu and move it to the Trash. If it still shows in
-System Settings › General › Login Items & Extensions, switch it off there.
+If Auto awake is on, turn it off first: that removes its hook from Claude Code's settings. Then quit
+ClaudeAwake from its menu and move it to the Trash. If it still shows in
+System Settings › General › Login Items & Extensions, switch it off there. A hook left behind does nothing
+once the app is gone.
 
 ---
 

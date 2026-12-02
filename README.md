@@ -37,6 +37,10 @@ Apple silicon · free during the beta
   working, and lets your Mac sleep again a few minutes after it finishes or waits for you (5 minutes by default).
   Cooling mode, safety sleep and the battery floor apply as always. Turn it on from its tile in the menu bar
   panel, or in Settings › Auto awake.
+- **Keep the display on** (from version 0.5.3, off by default). With Auto awake, the display can also stay on
+  while Claude Code is working, so you can follow it from across the room. It turns off as usual once Claude Code
+  finishes or waits for you. Until then, your Mac won't start the screen saver or lock on its own. Turn it on in
+  Settings › Auto awake.
 - **Cooling mode.** When the CPU warms up (85 °C by default), ClaudeAwake turns on Low Power Mode: your Mac
   gives up some speed, runs much cooler and keeps working. Your own Low Power Mode setting comes back once the
   Mac has cooled down, or when the session ends. You can turn it off in Settings › Safety › Cool down before sleeping.

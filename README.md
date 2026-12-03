@@ -41,6 +41,9 @@ Apple silicon · free during the beta
   while Claude Code is working, so you can follow it from across the room. It turns off as usual once Claude Code
   finishes or waits for you. Until then, your Mac won't start the screen saver or lock on its own. Turn it on in
   Settings › Auto awake.
+- **Sounds** (from version 0.5.4, off by default). With Auto awake, your Mac can play a sound when Claude Code
+  finishes, and another when it waits for you to approve a permission, answer a question or review a plan. Pick
+  each one among the macOS alert sounds in Settings › Auto awake. Focus modes don't silence them.
 - **Cooling mode.** When the CPU warms up (85 °C by default), ClaudeAwake turns on Low Power Mode: your Mac
   gives up some speed, runs much cooler and keeps working. Your own Low Power Mode setting comes back once the
   Mac has cooled down, or when the session ends. You can turn it off in Settings › Safety › Cool down before sleeping.

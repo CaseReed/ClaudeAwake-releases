@@ -6,6 +6,16 @@
     <language>en</language>
     <!-- items: newest first, added by scripts/release.sh -->
     <item>
+      <title>Version 0.5.6</title>
+      <pubDate>Mon, 21 Dec 2026 10:12:18 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/CaseReed/ClaudeAwake-releases/releases/tag/v0.5.6</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/CaseReed/ClaudeAwake-releases/releases/download/v0.5.6/ClaudeAwake-0.5.6.dmg" type="application/octet-stream" sparkle:edSignature="a3uHzPU4832QEm0etdZ7JJG01fPxVvPP22Q01+cVae+vHA3FHPb5EK7mkpO3hOCx7KVFjrgCLKZifdQ2DN/HAQ==" length="4366771"/>
+    </item>
+    <item>
       <title>Version 0.5.5</title>
       <pubDate>Thu, 17 Dec 2026 12:51:30 +0000</pubDate>
       <sparkle:version>21</sparkle:version>

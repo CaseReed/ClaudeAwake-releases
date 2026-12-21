@@ -117,9 +117,10 @@ Logs stay on your Mac until you export them and send them yourself.
 
 ## Updates and the end of the beta
 
-ClaudeAwake checks for a new version once a day and asks before installing it. You can also check from
-Settings › About › Check for updates. Each beta works until the date shown there. After that, lid-closed
-mode stays off until you install a newer version.
+ClaudeAwake checks for a new version once a day, downloads it in the background and installs it the next time
+it quits or your Mac restarts (since 0.5.6). You can also check from Settings › About › Check for updates.
+Each beta works until the date shown there. After that, lid-closed mode stays off until you install a newer
+version.
 
 ## Feedback
 
